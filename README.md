@@ -105,11 +105,10 @@ mnist-matrix/
 │   └── munge.py                      # parquet → mnist_atlas.bin 转换脚本
 ├── docs/
 │   └── preview.gif                   # README 内嵌演示（800×450, 10 fps, 12 秒）
-└── build/                              # 构建产物（可删除，重跑 build.sh 即重建）
-    ├── MNISTMatrix-x86_64.saver/       # x86_64 bundle
+└── build/                              # 构建产物（不入库；仓库里只发布 zip，重跑 build.sh 即重建）
     ├── MNISTMatrix-x86_64.saver.zip    # x86_64 预编译包（1.6 MB）
-    ├── MNISTMatrix-arm64.saver/        # arm64 bundle
-    └── MNISTMatrix-arm64.saver.zip     # arm64 预编译包（1.6 MB）
+    ├── MNISTMatrix-arm64.saver.zip     # arm64 预编译包（1.6 MB）
+    └── MNISTMatrix-*.saver/            # 解压后的 bundle，仅本地存在（已被 .gitignore 排除）
 ```
 
 ## 工作原理
